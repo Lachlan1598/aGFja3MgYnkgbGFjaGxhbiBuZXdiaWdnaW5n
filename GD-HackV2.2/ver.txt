@@ -1,0 +1,2 @@
+Version: 2.2
+app.app(ins).format(Version::2.2)
